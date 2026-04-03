@@ -8,7 +8,7 @@
 
 ## Description
 
-Can you find the flag in this disk image? 
+Can you find the flag in this disk image?
 
 Download the disk image [here](https://artifacts.picoctf.net/c/538/disko-1.dd.gz).
 
@@ -40,7 +40,7 @@ The searched flag was given out after running this command.
 
 ## Key Insights
 
-Strings is a powerfull tool, that offers a great start into forensical analysis.
+Strings is a powerful tool, that offers a great start into forensic analysis.
 
 ## Tools Used
 

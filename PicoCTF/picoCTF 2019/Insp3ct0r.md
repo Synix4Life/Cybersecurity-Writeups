@@ -20,7 +20,7 @@ Right from the start, I knew that the flag had to be hidden in the code, as it w
 
 Therefore, I started of by inspecting the HTML code. Very quickly, I discovered something in the "How" section. It was the first third of the flag.
 
-Because it stated explicitely three parts, I was very confident that the other two parts would be in CSS and JS, as those with HTML are the basic building blocks of the internet.
+Because it stated explicitly three parts, I was very confident that the other two parts would be in CSS and JS, as those with HTML are the basic building blocks of the internet.
 
 In the header, I discovered that two files named `mycss.css` and `myjs.js` were used.
 Because of that, I switched to the Network tab and inspected both of those files, where I quickly found the two missing pieces.
@@ -42,7 +42,7 @@ After that, I just concatenated them.
 
 ## Key Insights
 
-This was a neat little challange. Not really hard, but you need to know where you can find the CSS and JS files and how to inspect them. 
+This was a neat little challenge. Not really hard, but you need to know where you can find the CSS and JS files and how to inspect them.
 
 But for beginners, totally recommendable.
 

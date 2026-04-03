@@ -8,7 +8,7 @@ S1JZUFRPTklTR1JFQVQ=
 
 ## Approach
 
-We know the encrpytion is Base64. For that, there are multiple websites for decoding them. I choose [Base64Decode.org](https://www.base64decode.org/).
+We know the encryption is Base64. For that, there are multiple websites for decoding them. I choose [Base64Decode.org](https://www.base64decode.org/).
 
 ## Solution Steps
 

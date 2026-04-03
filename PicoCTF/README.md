@@ -3,8 +3,7 @@
 ![CTF](https://img.shields.io/badge/CTF-greenyellow?style=for-the-badge&logo=cachet&logoColor=black)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-crimson?style=for-the-badge&logo=bitwarden&logoColor=white)
 
-
-These WriteUps base on the CTFs0 of [PicoCTF](https://picoctf.org/).
+These WriteUps base on the CTFs of [PicoCTF](https://picoctf.org/).
 
 I recommend everyone checking them out, as they are a lot of fun!
 

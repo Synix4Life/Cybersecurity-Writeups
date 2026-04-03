@@ -16,9 +16,9 @@ I downloaded the corresponding png file from the source.
 
 ## Analysis
 
-As I opened the image, i saw a string consisting of numbers and "{}". Since we know that a flag has the form "picoCTF{...}", I already assumed this was the flag, but encoded. 
+As I opened the image, i saw a string consisting of numbers and "{}". Since we know that a flag has the form "picoCTF{...}", I already assumed this was the flag, but encoded.
 
-Very quickly, I discovered that the numbers are representations of the letters themselfs, where "A=1", "B=2", ...
+Very quickly, I discovered that the numbers are representations of the letters themselves, where "A=1", "B=2", ...
 After that, I just decoded it by hand.
 
 ## Solution Steps

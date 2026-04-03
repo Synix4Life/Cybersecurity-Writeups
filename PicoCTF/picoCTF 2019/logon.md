@@ -19,7 +19,7 @@ No files or initial setup needed
 We got a very simple website with just a login. Therefore, either the fields (login) itself has a vulnerability, or there is one hidden in the file.
 
 I started off with some SQL- Injection, but quickly noticed this wasn't the goal here.
-Doing this, I also noticed that you could login without typing anything the boxes, which strenghend this point.
+Doing this, I also noticed that you could login without typing anything the boxes, which strengthened this point.
 
 So I looked at the cookies and saw an "admin" cookie. From the description, we can assume that the admin is Joe, so I modified the cookie in the console and set it to true:
 

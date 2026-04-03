@@ -2,7 +2,7 @@
 
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-crimson?style=for-the-badge&logo=bitwarden&logoColor=white)
 
-These WriteUps base on the challanges of [OverTheWire](https://overthewire.org/wargames/).
+These WriteUps base on the challenges of [OverTheWire](https://overthewire.org/wargames/).
 
 I recommend everyone checking them out, as they are a lot of fun!
 

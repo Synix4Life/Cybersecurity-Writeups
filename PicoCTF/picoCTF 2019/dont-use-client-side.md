@@ -12,7 +12,7 @@ Can you break into this super secure portal? [link](https://jupiter.challenges.p
 
 ## Files/ Setup
 
-I opened the linked webside.
+I opened the linked website.
 
 ## Analysis
 
@@ -21,11 +21,11 @@ At first, I looked at the HTML code as always. I saw a function `verify()` getti
 So I went into the Debugger tab to look at the files.
 I saw a file called "(index)", which I knew was the HTML file currently rendered and looked into it.
 Right in the beginning, there is an inserted script with the function `verify()`. The flag is split, but I noticed that every substring had a multiple of a variable "split" in it.
-With this, I could just recreate the flag by going throught the substrings on the split numbers.
+With this, I could just recreate the flag by going through the substrings on the split numbers.
 
 ## Solution Steps
 
-1. Load the webside
+1. Load the website
 2. Go to Debugger and then Main Thread/ problem/.../(index)
 3. Build the flag out of the verify if checks
 
@@ -35,9 +35,9 @@ With this, I could just recreate the flag by going throught the substrings on th
 
 ## Key Insights
 
-An interesting challange. Because it is called "dont use client side", you could expect that you need to do server side checks.
+An interesting challenge. Because it is called "don't use client side", you could expect that you need to do server side checks.
 
-However, by just looking at the HTML file, you already get the solution, Acutally kind of easy, but also a bit funny.
+However, by just looking at the HTML file, you already get the solution, Actually kind of easy, but also a bit funny.
 
 ## Tools Used
 

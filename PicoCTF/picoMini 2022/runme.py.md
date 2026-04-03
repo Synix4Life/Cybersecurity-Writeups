@@ -30,7 +30,7 @@ However, I firstly looked at the file and already saw the flag.
 
 ## Key Insights
 
-This CTF was basically downloading a file and running/ reading it. It didn't provide any substantial use of programs or thinking about the solution. 
+This CTF was basically downloading a file and running/ reading it. It didn't provide any substantial use of programs or thinking about the solution.
 
 Therefore, this CTF was just not it.
 

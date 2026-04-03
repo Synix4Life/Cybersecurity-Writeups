@@ -37,7 +37,7 @@ Hereby, `-m 0` stands for the algorithm MD-5. For the following algorithms, I us
 
 I typed it in, but there was a second hash. So I repeated the steps, this time it was a SHA-1 hash. It resulted in "letmein" as the password.
 
-For the third and final hash, it was a SHA-256 hash that resulted in "qwery098". 
+For the third and final hash, it was a SHA-256 hash that resulted in "qwery098".
 
 After entering the final password, it showed me the flag.
 
@@ -54,11 +54,11 @@ After entering the final password, it showed me the flag.
 
 ## Key Insights
 
-Hashing is a great option, but if the passwords are weak, it is easy to crack, no matter which hashing- algoithm you use.
+Hashing is a great option, but if the passwords are weak, it is easy to crack, no matter which hashing- algorithm you use.
 
-This challange offered a great overview of how hash- cracking worked and also, helped to dive in more into the theoretical aspects behind hashes, e.g. what the hash- length says about the algorithm.
+This challenge offered a great overview of how hash- cracking worked and also, helped to dive in more into the theoretical aspects behind hashes, e.g. what the hash- length says about the algorithm.
 
-It was very fun and one of the most educational ones yet, since it implied learning about and using cruicial cybersecurity programs and frameworks. This is especially good if you learn by using them. For me, I never used hashcat, but could now use and expirience how powerful this tool actually is.
+It was very fun and one of the most educational ones yet, since it implied learning about and using crucial cybersecurity programs and frameworks. This is especially good if you learn by using them. For me, I never used hashcat, but could now use and experience how powerful this tool actually is.
 
 ## Tools Used
 

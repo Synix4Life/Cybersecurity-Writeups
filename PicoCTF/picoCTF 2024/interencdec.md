@@ -16,16 +16,16 @@ I downloaded the file.
 
 ## Analysis
 
-It looked at the file. It was pretty clear right away that we have a base64- decoding, since it ended with "==". 
-So i decoded it with: 
+It looked at the file. It was pretty clear right away that we have a base64- decoding, since it ended with "==".
+So i decoded it with:
 
 ```bash
 base64 -d enc_flag
 ```
 
-Using this, I got another base64- String with "b'...==' ". Well that is just another base64 String. So decode again, leaving the prefixed "b" out. 
+Using this, I got another base64- String with "b'...==' ". Well that is just another base64 String. So decode again, leaving the prefixed "b" out.
 
-After that I got a string with "...{...}". That looked like a caesar cipher. So I used [dcode](https://www.dcode.fr/caesar-cipher) to Brute- Force the Cipher, which got me the final result with shift 7.
+After that I got a string with "...{...}". That looked like a Caesar cipher. So I used [dcode](https://www.dcode.fr/caesar-cipher) to Brute- Force the Cipher, which got me the final result with shift 7.
 
 ## Solution Steps
 
@@ -33,6 +33,7 @@ After that I got a string with "...{...}". That looked like a caesar cipher. So 
     base64 -d enc_flag
     cat '...' | base64 -d
     ```
+
 2. Reverse the caesar cipher
 
 ## Flag
